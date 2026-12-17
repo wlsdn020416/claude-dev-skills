@@ -1,0 +1,16 @@
+{
+  "name": "secrets-to-env",
+  "version": "0.1.0",
+  "description": "Find hardcoded API keys and move them to .env and environment variables, with .env.example and history checks.",
+  "author": {
+    "name": "wlsdn020416"
+  },
+  "repository": "https://github.com/wlsdn020416/claude-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "secrets",
+    "api-key",
+    "dotenv",
+    "security"
+  ]
+}

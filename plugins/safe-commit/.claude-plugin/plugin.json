@@ -1,0 +1,16 @@
+{
+  "name": "safe-commit",
+  "version": "0.1.0",
+  "description": "Scan for secrets, .env files, large model weights and tracked-but-ignored files before committing and pushing.",
+  "author": {
+    "name": "wlsdn020416"
+  },
+  "repository": "https://github.com/wlsdn020416/claude-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "git",
+    "commit",
+    "secrets",
+    "gitignore"
+  ]
+}

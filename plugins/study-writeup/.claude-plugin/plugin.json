@@ -1,0 +1,16 @@
+{
+  "name": "study-writeup",
+  "version": "0.1.0",
+  "description": "Run a study folder's code and write a README and a short blog post (e.g. Velog) from the real output.",
+  "author": {
+    "name": "wlsdn020416"
+  },
+  "repository": "https://github.com/wlsdn020416/claude-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "readme",
+    "blog",
+    "velog",
+    "documentation"
+  ]
+}

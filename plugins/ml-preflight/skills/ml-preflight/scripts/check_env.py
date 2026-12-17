@@ -46,6 +46,8 @@ def try_import(module_name):
 
 
 def main():
+    # Windows에서 파이프로 실행하면 기본 cp949로 출력돼 한글이 깨진다
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     packages = DEFAULT_PACKAGES + sys.argv[1:]
 
     section("파이썬")

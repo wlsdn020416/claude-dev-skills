@@ -1,12 +1,34 @@
 {
-  "name": "ml-preflight",
-  "description": "ML environment preflight check skill for Claude Code",
-  "owner": { "name": "wlsdn020416" },
+  "name": "claude-dev-skills",
+  "description": "Claude Code skills built from the author's own Claude Code usage insights report",
+  "owner": {
+    "name": "wlsdn020416"
+  },
   "plugins": [
     {
       "name": "ml-preflight",
-      "source": "./",
-      "description": "Check torch/ultralytics/polars versions, imports, CUDA and pip conflicts before ML training"
+      "source": "./plugins/ml-preflight",
+      "description": "Check a Python ML environment (torch, ultralytics, polars, CUDA, import crashes) before training, and answer library-behavior questions from installed source."
+    },
+    {
+      "name": "safe-commit",
+      "source": "./plugins/safe-commit",
+      "description": "Scan for secrets, .env files, large model weights and tracked-but-ignored files before committing and pushing."
+    },
+    {
+      "name": "study-writeup",
+      "source": "./plugins/study-writeup",
+      "description": "Run a study folder's code and write a README and a short blog post (e.g. Velog) from the real output."
+    },
+    {
+      "name": "secrets-to-env",
+      "source": "./plugins/secrets-to-env",
+      "description": "Find hardcoded API keys and move them to .env and environment variables, with .env.example and history checks."
+    },
+    {
+      "name": "win-dev-doctor",
+      "source": "./plugins/win-dev-doctor",
+      "description": "Diagnose Windows dev environment problems: missing git/gh/python, PATH, gh login, cp949 encoding, execution policy, long paths."
     }
   ]
 }

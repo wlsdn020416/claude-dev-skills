@@ -2,8 +2,16 @@
   "name": "ml-preflight",
   "version": "0.1.0",
   "description": "Check a Python ML environment (torch, ultralytics, polars, CUDA, import crashes) before training, and answer library-behavior questions from installed source.",
-  "author": { "name": "wlsdn020416" },
-  "repository": "https://github.com/wlsdn020416/ml-preflight",
+  "author": {
+    "name": "wlsdn020416"
+  },
+  "repository": "https://github.com/wlsdn020416/claude-dev-skills",
   "license": "MIT",
-  "keywords": ["ml", "pytorch", "yolo", "ultralytics", "environment", "preflight"]
+  "keywords": [
+    "ml",
+    "pytorch",
+    "yolo",
+    "ultralytics",
+    "environment"
+  ]
 }

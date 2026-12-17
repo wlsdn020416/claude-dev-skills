@@ -1,0 +1,17 @@
+{
+  "name": "win-dev-doctor",
+  "version": "0.1.0",
+  "description": "Diagnose Windows dev environment problems: missing git/gh/python, PATH, gh login, cp949 encoding, execution policy, long paths.",
+  "author": {
+    "name": "wlsdn020416"
+  },
+  "repository": "https://github.com/wlsdn020416/claude-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "windows",
+    "path",
+    "encoding",
+    "powershell",
+    "git"
+  ]
+}
