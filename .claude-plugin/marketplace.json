@@ -1,0 +1,12 @@
+{
+  "name": "ml-preflight",
+  "description": "ML environment preflight check skill for Claude Code",
+  "owner": { "name": "wlsdn020416" },
+  "plugins": [
+    {
+      "name": "ml-preflight",
+      "source": "./",
+      "description": "Check torch/ultralytics/polars versions, imports, CUDA and pip conflicts before ML training"
+    }
+  ]
+}
